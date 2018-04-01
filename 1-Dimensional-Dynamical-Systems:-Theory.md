@@ -1,1 +1,1 @@
-# 1-Dimensional Dynamical Systems: Theory
+# 1 Dimensional Dynamical Systems: Theory
