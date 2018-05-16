@@ -1,4 +1,4 @@
-# 1 Dimensional Dynamical Systems: Technical
+# Dynamical Systems
 This is a technical overview of the DynamicalSystem1D class
 ## Dependencies
 Curves requires matplotlib and SymPy, so be sure to have those prepared and ready to go.
